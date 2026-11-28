@@ -1,0 +1,14 @@
+{
+  "name": "TONY | J.A.R.V.I.S. 1.0 — COMMAND CENTER",
+  "short_name": "JARVIS",
+  "description": "Central de comando operacional pessoal",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0B0B",
+  "theme_color": "#0B0B0B",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/jarvis-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
